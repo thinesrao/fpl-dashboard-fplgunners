@@ -5,12 +5,12 @@
     "leagueNameEn": "Gunners League",
     "seasonLabel": "Season 7",
     "managerCount": 133,
-    "lastFinishedGw": 13,
-    "lastUpdatedUtc": "2026-12-04T14:26:02.046866+00:00",
+    "lastFinishedGw": 14,
+    "lastUpdatedUtc": "2026-12-07T13:10:46.108837+00:00",
     "liveGw": null,
     "nextGw": {
-      "number": 14,
-      "deadlineUtc": "2026-12-05T11:00:00Z"
+      "number": 15,
+      "deadlineUtc": "2026-12-12T13:30:00Z"
     }
   },
   "standings": [
@@ -20,17 +20,17 @@
       "entryId": 22606,
       "manager": "Yuen Khai Khoo",
       "team": "Ødeparfum",
-      "gwPoints": 58,
-      "total": 867
+      "gwPoints": 56,
+      "total": 923
     },
     {
       "rank": 2,
-      "lastRank": 2,
-      "entryId": 2548010,
-      "manager": "Jackie Teh",
-      "team": "JackSPN FC",
-      "gwPoints": 49,
-      "total": 844
+      "lastRank": 4,
+      "entryId": 714948,
+      "manager": "andy Yap",
+      "team": "Arsenal EPL champ 26",
+      "gwPoints": 65,
+      "total": 903
     },
     {
       "rank": 3,
@@ -38,17 +38,17 @@
       "entryId": 3535051,
       "manager": "黑翼 白毛",
       "team": "Rayproof Kyrielight",
-      "gwPoints": 44,
-      "total": 838
+      "gwPoints": 54,
+      "total": 892
     },
     {
       "rank": 4,
-      "lastRank": 4,
-      "entryId": 714948,
-      "manager": "andy Yap",
-      "team": "Arsenal EPL champ 26",
-      "gwPoints": 48,
-      "total": 838
+      "lastRank": 2,
+      "entryId": 2548010,
+      "manager": "Jackie Teh",
+      "team": "JackSPN FC",
+      "gwPoints": 46,
+      "total": 890
     },
     {
       "rank": 5,
@@ -56,1124 +56,1124 @@
       "entryId": 2361956,
       "manager": "TL T",
       "team": "Dink Synergy",
-      "gwPoints": 39,
-      "total": 825
+      "gwPoints": 61,
+      "total": 886
     },
     {
       "rank": 6,
-      "lastRank": 11,
+      "lastRank": 6,
       "entryId": 1145050,
       "manager": "Soh Chee Siang",
       "team": "Bukayo Siang",
-      "gwPoints": 68,
-      "total": 823
+      "gwPoints": 59,
+      "total": 882
     },
     {
       "rank": 7,
-      "lastRank": 8,
-      "entryId": 5943444,
-      "manager": "Kean Wu Tan",
-      "team": "Arsenal4Ever",
-      "gwPoints": 51,
-      "total": 823
+      "lastRank": 11,
+      "entryId": 49767,
+      "manager": "Ng yucong",
+      "team": "Yucong",
+      "gwPoints": 61,
+      "total": 874
     },
     {
       "rank": 8,
-      "lastRank": 6,
+      "lastRank": 8,
       "entryId": 66734,
       "manager": "Darryl Koh",
       "team": "Ruby Palace FC",
-      "gwPoints": 39,
-      "total": 821
+      "gwPoints": 46,
+      "total": 867
     },
     {
       "rank": 9,
-      "lastRank": 10,
+      "lastRank": 7,
+      "entryId": 5943444,
+      "manager": "Kean Wu Tan",
+      "team": "Arsenal4Ever",
+      "gwPoints": 42,
+      "total": 865
+    },
+    {
+      "rank": 10,
+      "lastRank": 9,
       "entryId": 178214,
       "manager": "Low Chee Kuang",
       "team": "FPL_Yoshi",
-      "gwPoints": 50,
-      "total": 817
+      "gwPoints": 38,
+      "total": 855
     },
     {
-      "rank": 9,
+      "rank": 10,
       "lastRank": 9,
       "entryId": 4778037,
       "manager": "Nicholas Thinesh",
       "team": "ItsNotDone",
-      "gwPoints": 48,
-      "total": 817
-    },
-    {
-      "rank": 11,
-      "lastRank": 7,
-      "entryId": 49767,
-      "manager": "Ng yucong",
-      "team": "Yucong",
-      "gwPoints": 37,
-      "total": 813
+      "gwPoints": 38,
+      "total": 855
     },
     {
       "rank": 12,
-      "lastRank": 12,
-      "entryId": 449423,
-      "manager": "KaiJun Wong",
-      "team": "Kai Have Words",
-      "gwPoints": 52,
-      "total": 805
+      "lastRank": 15,
+      "entryId": 8465040,
+      "manager": "Joshua see",
+      "team": "2inAroW",
+      "gwPoints": 58,
+      "total": 849
     },
     {
       "rank": 13,
-      "lastRank": 14,
-      "entryId": 2563224,
-      "manager": "Yong Kong Soon",
-      "team": "ftygunners",
+      "lastRank": 19,
+      "entryId": 1187104,
+      "manager": "V Buster",
+      "team": "DCFC",
       "gwPoints": 57,
-      "total": 796
+      "total": 845
     },
     {
       "rank": 14,
-      "lastRank": 19,
-      "entryId": 4873781,
-      "manager": "Tony Wong",
-      "team": "TehCBeng",
-      "gwPoints": 58,
-      "total": 793
-    },
-    {
-      "rank": 15,
-      "lastRank": 24,
-      "entryId": 2023866,
-      "manager": "Dan Ye Sheng",
-      "team": "Mamadueke",
-      "gwPoints": 64,
-      "total": 791
+      "lastRank": 26,
+      "entryId": 859397,
+      "manager": "X -23",
+      "team": "X-23",
+      "gwPoints": 71,
+      "total": 844
     },
     {
       "rank": 15,
       "lastRank": 22,
-      "entryId": 8465040,
-      "manager": "Joshua see",
-      "team": "2inAroW",
-      "gwPoints": 62,
-      "total": 791
-    },
-    {
-      "rank": 17,
-      "lastRank": 18,
-      "entryId": 6877470,
-      "manager": "Danny Chong",
-      "team": "Danny's Team",
-      "gwPoints": 55,
-      "total": 790
-    },
-    {
-      "rank": 18,
-      "lastRank": 13,
-      "entryId": 3497040,
-      "manager": "Ken How",
-      "team": "rrrrrr",
-      "gwPoints": 50,
-      "total": 790
-    },
-    {
-      "rank": 19,
-      "lastRank": 26,
-      "entryId": 1187104,
-      "manager": "V Buster",
-      "team": "DCFC",
-      "gwPoints": 62,
-      "total": 788
-    },
-    {
-      "rank": 20,
-      "lastRank": 17,
-      "entryId": 5954775,
-      "manager": "Jason Chew",
-      "team": "我廠就係咁L Firm",
-      "gwPoints": 50,
-      "total": 787
-    },
-    {
-      "rank": 21,
-      "lastRank": 28,
-      "entryId": 6521667,
-      "manager": "Steve Lee",
-      "team": "Steve's Team",
-      "gwPoints": 62,
-      "total": 783
-    },
-    {
-      "rank": 22,
-      "lastRank": 21,
       "entryId": 1165661,
       "manager": "Frankie Ng",
       "team": "Arsenal7613",
-      "gwPoints": 48,
-      "total": 781
+      "gwPoints": 63,
+      "total": 844
     },
     {
-      "rank": 23,
+      "rank": 16,
+      "lastRank": 14,
+      "entryId": 4873781,
+      "manager": "Tony Wong",
+      "team": "TehCBeng",
+      "gwPoints": 49,
+      "total": 842
+    },
+    {
+      "rank": 17,
       "lastRank": 15,
-      "entryId": 6255292,
-      "manager": "Chee Hoe",
-      "team": "WaDafuQz",
-      "gwPoints": 42,
-      "total": 780
+      "entryId": 2023866,
+      "manager": "Dan Ye Sheng",
+      "team": "Mamadueke",
+      "gwPoints": 47,
+      "total": 838
     },
     {
-      "rank": 24,
-      "lastRank": 20,
-      "entryId": 5706524,
-      "manager": "Qxuan 8188",
-      "team": "Artetalized",
+      "rank": 18,
+      "lastRank": 12,
+      "entryId": 449423,
+      "manager": "KaiJun Wong",
+      "team": "Kai Have Words",
+      "gwPoints": 31,
+      "total": 836
+    },
+    {
+      "rank": 19,
+      "lastRank": 17,
+      "entryId": 6877470,
+      "manager": "Danny Chong",
+      "team": "Danny's Team",
       "gwPoints": 45,
-      "total": 779
+      "total": 835
     },
     {
-      "rank": 25,
+      "rank": 20,
+      "lastRank": 18,
+      "entryId": 3497040,
+      "manager": "Ken How",
+      "team": "rrrrrr",
+      "gwPoints": 45,
+      "total": 835
+    },
+    {
+      "rank": 21,
       "lastRank": 25,
       "entryId": 8018256,
       "manager": "Kevin Yip",
       "team": "Gunner@Kywl1992",
+      "gwPoints": 55,
+      "total": 833
+    },
+    {
+      "rank": 22,
+      "lastRank": 21,
+      "entryId": 6521667,
+      "manager": "Steve Lee",
+      "team": "Steve's Team",
+      "gwPoints": 49,
+      "total": 832
+    },
+    {
+      "rank": 23,
+      "lastRank": 23,
+      "entryId": 6255292,
+      "manager": "Chee Hoe",
+      "team": "WaDafuQz",
       "gwPoints": 51,
-      "total": 778
+      "total": 831
+    },
+    {
+      "rank": 24,
+      "lastRank": 20,
+      "entryId": 5954775,
+      "manager": "Jason Chew",
+      "team": "我廠就係咁L Firm",
+      "gwPoints": 44,
+      "total": 831
+    },
+    {
+      "rank": 25,
+      "lastRank": 13,
+      "entryId": 2563224,
+      "manager": "Yong Kong Soon",
+      "team": "ftygunners",
+      "gwPoints": 34,
+      "total": 830
     },
     {
       "rank": 26,
-      "lastRank": 16,
-      "entryId": 859397,
-      "manager": "X -23",
-      "team": "X-23",
-      "gwPoints": 36,
-      "total": 773
-    },
-    {
-      "rank": 27,
-      "lastRank": 23,
-      "entryId": 125014,
-      "manager": "Ivan Ho",
-      "team": "The Football Guy MY",
-      "gwPoints": 39,
-      "total": 766
-    },
-    {
-      "rank": 28,
-      "lastRank": 41,
-      "entryId": 23420,
-      "manager": "Kar Yee Ang",
-      "team": "BlizzardFl@ReZ™",
-      "gwPoints": 60,
-      "total": 764
-    },
-    {
-      "rank": 29,
-      "lastRank": 45,
-      "entryId": 3555551,
-      "manager": "WAI HONG Yap",
-      "team": "嫩嫩佬佬枪手",
-      "gwPoints": 66,
-      "total": 764
-    },
-    {
-      "rank": 30,
-      "lastRank": 43,
-      "entryId": 3414533,
-      "manager": "Ng Jian Ming",
-      "team": "Jose Mourinho 666",
-      "gwPoints": 62,
-      "total": 763
-    },
-    {
-      "rank": 31,
-      "lastRank": 38,
+      "lastRank": 31,
       "entryId": 3071487,
       "manager": "William Goh",
       "team": "会飞的企鹅�",
-      "gwPoints": 56,
-      "total": 760
+      "gwPoints": 66,
+      "total": 826
+    },
+    {
+      "rank": 27,
+      "lastRank": 30,
+      "entryId": 3414533,
+      "manager": "Ng Jian Ming",
+      "team": "Jose Mourinho 666",
+      "gwPoints": 61,
+      "total": 824
+    },
+    {
+      "rank": 28,
+      "lastRank": 45,
+      "entryId": 1228858,
+      "manager": "Philip Beh Jing Hong",
+      "team": "The Invincibles",
+      "gwPoints": 73,
+      "total": 819
+    },
+    {
+      "rank": 28,
+      "lastRank": 24,
+      "entryId": 5706524,
+      "manager": "Qxuan 8188",
+      "team": "Artetalized",
+      "gwPoints": 40,
+      "total": 819
+    },
+    {
+      "rank": 30,
+      "lastRank": 28,
+      "entryId": 23420,
+      "manager": "Kar Yee Ang",
+      "team": "BlizzardFl@ReZ™",
+      "gwPoints": 52,
+      "total": 816
+    },
+    {
+      "rank": 30,
+      "lastRank": 27,
+      "entryId": 125014,
+      "manager": "Ivan Ho",
+      "team": "The Football Guy MY",
+      "gwPoints": 50,
+      "total": 816
     },
     {
       "rank": 32,
-      "lastRank": 33,
-      "entryId": 342541,
-      "manager": "louis thong",
-      "team": "fongwan@Arsenal",
-      "gwPoints": 46,
-      "total": 756
+      "lastRank": 49,
+      "entryId": 2305234,
+      "manager": "Jet Chan",
+      "team": "RisingGunner2027",
+      "gwPoints": 71,
+      "total": 813
     },
     {
       "rank": 33,
-      "lastRank": 29,
-      "entryId": 2335797,
-      "manager": "Chooi Weng Keat",
-      "team": "Chooi's Team",
-      "gwPoints": 40,
-      "total": 756
+      "lastRank": 52,
+      "entryId": 1763686,
+      "manager": "Steve Strange",
+      "team": "The Marvel 11",
+      "gwPoints": 71,
+      "total": 809
     },
     {
       "rank": 34,
-      "lastRank": 27,
-      "entryId": 649855,
-      "manager": "soo sheng",
-      "team": "Gunner92",
-      "gwPoints": 34,
-      "total": 755
+      "lastRank": 40,
+      "entryId": 70837,
+      "manager": "Liang Arsenal",
+      "team": "liang",
+      "gwPoints": 57,
+      "total": 807
     },
     {
       "rank": 35,
-      "lastRank": 37,
-      "entryId": 441761,
-      "manager": "Lee Wei Lun",
-      "team": "gunnerlun0906",
-      "gwPoints": 49,
-      "total": 754
+      "lastRank": 33,
+      "entryId": 2335797,
+      "manager": "Chooi Weng Keat",
+      "team": "Chooi's Team",
+      "gwPoints": 51,
+      "total": 807
     },
     {
       "rank": 36,
-      "lastRank": 53,
-      "entryId": 1969259,
-      "manager": "Jasper Ong",
-      "team": "Casper Gunner",
-      "gwPoints": 67,
-      "total": 754
+      "lastRank": 29,
+      "entryId": 3555551,
+      "manager": "WAI HONG Yap",
+      "team": "嫩嫩佬佬枪手",
+      "gwPoints": 43,
+      "total": 807
     },
     {
       "rank": 37,
-      "lastRank": 32,
-      "entryId": 5989540,
-      "manager": "Kevin Chong",
-      "team": "Kwin",
-      "gwPoints": 41,
-      "total": 753
+      "lastRank": 35,
+      "entryId": 441761,
+      "manager": "Lee Wei Lun",
+      "team": "gunnerlun0906",
+      "gwPoints": 51,
+      "total": 805
     },
     {
       "rank": 38,
-      "lastRank": 31,
+      "lastRank": 48,
+      "entryId": 8515480,
+      "manager": "Kelvin. C",
+      "team": "Arsenal Always",
+      "gwPoints": 62,
+      "total": 805
+    },
+    {
+      "rank": 39,
+      "lastRank": 44,
+      "entryId": 1161896,
+      "manager": "Number 14 Sit",
+      "team": "Number 14 Sit",
+      "gwPoints": 57,
+      "total": 803
+    },
+    {
+      "rank": 40,
+      "lastRank": 32,
+      "entryId": 342541,
+      "manager": "louis thong",
+      "team": "fongwan@Arsenal",
+      "gwPoints": 43,
+      "total": 799
+    },
+    {
+      "rank": 41,
+      "lastRank": 50,
+      "entryId": 1345189,
+      "manager": "Ye Peng Tang",
+      "team": "peng2257",
+      "gwPoints": 59,
+      "total": 797
+    },
+    {
+      "rank": 42,
+      "lastRank": 36,
+      "entryId": 1969259,
+      "manager": "Jasper Ong",
+      "team": "Casper Gunner",
+      "gwPoints": 41,
+      "total": 795
+    },
+    {
+      "rank": 43,
+      "lastRank": 39,
+      "entryId": 1361216,
+      "manager": "Johnny Chung Li",
+      "team": "Rambo1-AfterReview",
+      "gwPoints": 43,
+      "total": 794
+    },
+    {
+      "rank": 44,
+      "lastRank": 42,
+      "entryId": 3620917,
+      "manager": "Chee Hoong Jun",
+      "team": "0 years more",
+      "gwPoints": 45,
+      "total": 794
+    },
+    {
+      "rank": 45,
+      "lastRank": 43,
+      "entryId": 4865241,
+      "manager": "Creus HY",
+      "team": "The Mighty Arsenal",
+      "gwPoints": 46,
+      "total": 793
+    },
+    {
+      "rank": 46,
+      "lastRank": 72,
+      "entryId": 1210174,
+      "manager": "Henry XIV",
+      "team": "Henry xiv",
+      "gwPoints": 88,
+      "total": 792
+    },
+    {
+      "rank": 47,
+      "lastRank": 38,
       "entryId": 4553564,
       "manager": "CheePue Chan",
       "team": "《范特西》是歌手周杰伦第二张录音室专辑",
       "gwPoints": 39,
-      "total": 752
-    },
-    {
-      "rank": 39,
-      "lastRank": 36,
-      "entryId": 1361216,
-      "manager": "Johnny Chung Li",
-      "team": "Rambo1-AfterReview",
-      "gwPoints": 45,
-      "total": 751
-    },
-    {
-      "rank": 40,
-      "lastRank": 38,
-      "entryId": 70837,
-      "manager": "Liang Arsenal",
-      "team": "liang",
-      "gwPoints": 46,
-      "total": 750
-    },
-    {
-      "rank": 41,
-      "lastRank": 35,
-      "entryId": 2418579,
-      "manager": "Hoo Mim Cong",
-      "team": "MC Hoo10",
-      "gwPoints": 43,
-      "total": 749
-    },
-    {
-      "rank": 42,
-      "lastRank": 62,
-      "entryId": 3620917,
-      "manager": "Chee Hoong Jun",
-      "team": "0 years more",
-      "gwPoints": 76,
-      "total": 749
-    },
-    {
-      "rank": 43,
-      "lastRank": 38,
-      "entryId": 4865241,
-      "manager": "Creus HY",
-      "team": "The Mighty Arsenal",
-      "gwPoints": 43,
-      "total": 747
-    },
-    {
-      "rank": 44,
-      "lastRank": 49,
-      "entryId": 1161896,
-      "manager": "Number 14 Sit",
-      "team": "Number 14 Sit",
-      "gwPoints": 52,
-      "total": 746
-    },
-    {
-      "rank": 45,
-      "lastRank": 42,
-      "entryId": 1228858,
-      "manager": "Philip Beh Jing Hong",
-      "team": "The Invincibles",
-      "gwPoints": 43,
-      "total": 746
-    },
-    {
-      "rank": 46,
-      "lastRank": 34,
-      "entryId": 2679882,
-      "manager": "Francis Chong",
-      "team": "Haaland Already bro",
-      "gwPoints": 36,
-      "total": 744
-    },
-    {
-      "rank": 47,
-      "lastRank": 46,
-      "entryId": 3168002,
-      "manager": "KP Khor",
-      "team": "BaHaMan FC",
-      "gwPoints": 46,
-      "total": 743
+      "total": 791
     },
     {
       "rank": 48,
-      "lastRank": 55,
-      "entryId": 8515480,
-      "manager": "Kelvin. C",
-      "team": "Arsenal Always",
-      "gwPoints": 57,
-      "total": 743
-    },
-    {
-      "rank": 49,
-      "lastRank": 47,
-      "entryId": 2305234,
-      "manager": "Jet Chan",
-      "team": "RisingGunner2027",
-      "gwPoints": 46,
-      "total": 742
-    },
-    {
-      "rank": 50,
-      "lastRank": 52,
-      "entryId": 1345189,
-      "manager": "Ye Peng Tang",
-      "team": "peng2257",
-      "gwPoints": 51,
-      "total": 738
-    },
-    {
-      "rank": 51,
-      "lastRank": 48,
+      "lastRank": 51,
       "entryId": 6737029,
       "manager": "Teong Ah",
       "team": "Gunners For Life",
-      "gwPoints": 44,
-      "total": 738
+      "gwPoints": 52,
+      "total": 790
     },
     {
-      "rank": 52,
-      "lastRank": 30,
-      "entryId": 1763686,
-      "manager": "Steve Strange",
-      "team": "The Marvel 11",
-      "gwPoints": 24,
-      "total": 738
+      "rank": 49,
+      "lastRank": 34,
+      "entryId": 649855,
+      "manager": "soo sheng",
+      "team": "Gunner92",
+      "gwPoints": 32,
+      "total": 787
+    },
+    {
+      "rank": 50,
+      "lastRank": 37,
+      "entryId": 5989540,
+      "manager": "Kevin Chong",
+      "team": "Kwin",
+      "gwPoints": 34,
+      "total": 787
+    },
+    {
+      "rank": 51,
+      "lastRank": 41,
+      "entryId": 2418579,
+      "manager": "Hoo Mim Cong",
+      "team": "MC Hoo10",
+      "gwPoints": 37,
+      "total": 786
+    },
+    {
+      "rank": 51,
+      "lastRank": 46,
+      "entryId": 2679882,
+      "manager": "Francis Chong",
+      "team": "Haaland Already bro",
+      "gwPoints": 42,
+      "total": 786
     },
     {
       "rank": 53,
-      "lastRank": 56,
+      "lastRank": 53,
       "entryId": 2189002,
       "manager": "ChernChung Poh",
       "team": "又白又圆",
-      "gwPoints": 51,
-      "total": 736
+      "gwPoints": 48,
+      "total": 784
     },
     {
       "rank": 54,
-      "lastRank": 44,
-      "entryId": 2438816,
-      "manager": "Wai Onn Phoo",
-      "team": "39Bruno GuimaRice41",
+      "lastRank": 47,
+      "entryId": 3168002,
+      "manager": "KP Khor",
+      "team": "BaHaMan FC",
       "gwPoints": 36,
-      "total": 736
+      "total": 779
     },
     {
       "rank": 55,
       "lastRank": 57,
-      "entryId": 1166112,
-      "manager": "Joen Low",
-      "team": "Joen 41",
-      "gwPoints": 50,
-      "total": 732
+      "entryId": 2547226,
+      "manager": "무패의 아르테타",
+      "team": "자호의 포병단",
+      "gwPoints": 51,
+      "total": 779
     },
     {
       "rank": 56,
       "lastRank": 54,
+      "entryId": 2438816,
+      "manager": "Wai Onn Phoo",
+      "team": "39Bruno GuimaRice41",
+      "gwPoints": 41,
+      "total": 777
+    },
+    {
+      "rank": 57,
+      "lastRank": 56,
       "entryId": 2462192,
       "manager": "Kevin Low",
       "team": "It’s not Done FC",
       "gwPoints": 45,
-      "total": 731
+      "total": 776
     },
     {
       "rank": 57,
-      "lastRank": 51,
-      "entryId": 2547226,
-      "manager": "무패의 아르테타",
-      "team": "자호의 포병단",
-      "gwPoints": 38,
-      "total": 728
-    },
-    {
-      "rank": 58,
-      "lastRank": 50,
-      "entryId": 2103225,
-      "manager": "Cheehow Koh",
-      "team": "how92",
-      "gwPoints": 31,
-      "total": 725
-    },
-    {
-      "rank": 59,
-      "lastRank": 63,
+      "lastRank": 59,
       "entryId": 5516972,
       "manager": "Ivan Leong",
       "team": "Gunner FC",
-      "gwPoints": 54,
-      "total": 725
+      "gwPoints": 51,
+      "total": 776
+    },
+    {
+      "rank": 59,
+      "lastRank": 55,
+      "entryId": 1166112,
+      "manager": "Joen Low",
+      "team": "Joen 41",
+      "gwPoints": 40,
+      "total": 772
     },
     {
       "rank": 60,
-      "lastRank": 72,
-      "entryId": 1146160,
-      "manager": "Wei Yu Chow",
-      "team": "Dutch Man Team",
-      "gwPoints": 62,
-      "total": 724
-    },
-    {
-      "rank": 61,
-      "lastRank": 58,
-      "entryId": 5498572,
-      "manager": "Arjong Lim",
-      "team": "ManOfTheMatch 10",
-      "gwPoints": 45,
-      "total": 723
-    },
-    {
-      "rank": 62,
-      "lastRank": 60,
-      "entryId": 4381064,
-      "manager": "Kim Tay",
-      "team": "SourKim FC",
-      "gwPoints": 39,
-      "total": 715
-    },
-    {
-      "rank": 63,
-      "lastRank": 59,
-      "entryId": 3684555,
-      "manager": "Kris Chin",
-      "team": "Kris's Team",
-      "gwPoints": 38,
-      "total": 715
-    },
-    {
-      "rank": 64,
-      "lastRank": 61,
-      "entryId": 4625209,
-      "manager": "Ah Vin",
-      "team": "It's Not Done. 41",
-      "gwPoints": 37,
-      "total": 711
-    },
-    {
-      "rank": 65,
-      "lastRank": 73,
+      "lastRank": 65,
       "entryId": 4844838,
       "manager": "JQ LIM",
       "team": "Arsenalism",
-      "gwPoints": 49,
-      "total": 710
+      "gwPoints": 59,
+      "total": 769
     },
     {
-      "rank": 66,
-      "lastRank": 69,
+      "rank": 61,
+      "lastRank": 61,
+      "entryId": 5498572,
+      "manager": "Arjong Lim",
+      "team": "ManOfTheMatch 10",
+      "gwPoints": 44,
+      "total": 767
+    },
+    {
+      "rank": 62,
+      "lastRank": 66,
       "entryId": 1705743,
       "manager": "7 Star",
       "team": "7 Star",
-      "gwPoints": 46,
-      "total": 709
+      "gwPoints": 55,
+      "total": 764
+    },
+    {
+      "rank": 63,
+      "lastRank": 58,
+      "entryId": 2103225,
+      "manager": "Cheehow Koh",
+      "team": "how92",
+      "gwPoints": 37,
+      "total": 762
+    },
+    {
+      "rank": 64,
+      "lastRank": 62,
+      "entryId": 4381064,
+      "manager": "Kim Tay",
+      "team": "SourKim FC",
+      "gwPoints": 45,
+      "total": 760
+    },
+    {
+      "rank": 65,
+      "lastRank": 63,
+      "entryId": 3684555,
+      "manager": "Kris Chin",
+      "team": "Kris's Team",
+      "gwPoints": 45,
+      "total": 760
+    },
+    {
+      "rank": 66,
+      "lastRank": 70,
+      "entryId": 8526535,
+      "manager": "Man Yuan",
+      "team": "Gunner Here",
+      "gwPoints": 54,
+      "total": 759
     },
     {
       "rank": 67,
+      "lastRank": 60,
+      "entryId": 1146160,
+      "manager": "Wei Yu Chow",
+      "team": "Dutch Man Team",
+      "gwPoints": 35,
+      "total": 759
+    },
+    {
+      "rank": 68,
+      "lastRank": 75,
+      "entryId": 2292092,
+      "manager": "Chen Wei Khang",
+      "team": "hihi",
+      "gwPoints": 55,
+      "total": 756
+    },
+    {
+      "rank": 69,
+      "lastRank": 64,
+      "entryId": 4625209,
+      "manager": "Ah Vin",
+      "team": "It's Not Done. 41",
+      "gwPoints": 45,
+      "total": 756
+    },
+    {
+      "rank": 70,
       "lastRank": 67,
       "entryId": 3353096,
       "manager": "Eve Tan",
       "team": "eve",
-      "gwPoints": 44,
-      "total": 709
+      "gwPoints": 43,
+      "total": 752
     },
     {
-      "rank": 68,
-      "lastRank": 66,
+      "rank": 71,
+      "lastRank": 79,
+      "entryId": 2942629,
+      "manager": "Takki Low",
+      "team": "Takki 蔚蕓子",
+      "gwPoints": 57,
+      "total": 750
+    },
+    {
+      "rank": 72,
+      "lastRank": 81,
+      "entryId": 688643,
+      "manager": "Joni Wong",
+      "team": "Ting Tong United",
+      "gwPoints": 59,
+      "total": 750
+    },
+    {
+      "rank": 73,
+      "lastRank": 68,
       "entryId": 3493788,
       "manager": "Han Siang Ku",
       "team": "BaKu",
       "gwPoints": 41,
-      "total": 707
-    },
-    {
-      "rank": 69,
-      "lastRank": 83,
-      "entryId": 2329276,
-      "manager": "Tim Lau",
-      "team": "Acube",
-      "gwPoints": 59,
-      "total": 706
-    },
-    {
-      "rank": 70,
-      "lastRank": 64,
-      "entryId": 8526535,
-      "manager": "Man Yuan",
-      "team": "Gunner Here",
-      "gwPoints": 35,
-      "total": 705
-    },
-    {
-      "rank": 71,
-      "lastRank": 76,
-      "entryId": 2829227,
-      "manager": "A K",
-      "team": "ARsaNT",
-      "gwPoints": 49,
-      "total": 705
-    },
-    {
-      "rank": 72,
-      "lastRank": 74,
-      "entryId": 1210174,
-      "manager": "Henry XIV",
-      "team": "Henry xiv",
-      "gwPoints": 44,
-      "total": 704
-    },
-    {
-      "rank": 73,
-      "lastRank": 92,
-      "entryId": 8263806,
-      "manager": "Teh Kwong Chi",
-      "team": "TKC 4",
-      "gwPoints": 68,
-      "total": 703
+      "total": 748
     },
     {
       "rank": 74,
-      "lastRank": 65,
-      "entryId": 8416231,
-      "manager": "Cheong Chee Poi",
-      "team": "northlondonforever94",
-      "gwPoints": 35,
-      "total": 703
-    },
-    {
-      "rank": 75,
-      "lastRank": 68,
-      "entryId": 2292092,
-      "manager": "Chen Wei Khang",
-      "team": "hihi",
-      "gwPoints": 37,
-      "total": 701
-    },
-    {
-      "rank": 76,
-      "lastRank": 87,
-      "entryId": 5588504,
-      "manager": "Kah Sheng C",
-      "team": "Twinkle Gooner",
-      "gwPoints": 53,
-      "total": 697
-    },
-    {
-      "rank": 76,
-      "lastRank": 71,
-      "entryId": 5622016,
-      "manager": "lee jeck",
-      "team": "Lee Jeck",
-      "gwPoints": 34,
-      "total": 697
-    },
-    {
-      "rank": 78,
-      "lastRank": 74,
-      "entryId": 4795257,
-      "manager": "lee heng keh chung",
-      "team": "harvest day",
-      "gwPoints": 37,
-      "total": 697
-    },
-    {
-      "rank": 79,
-      "lastRank": 70,
-      "entryId": 2942629,
-      "manager": "Takki Low",
-      "team": "Takki 蔚蕓子",
-      "gwPoints": 30,
-      "total": 693
-    },
-    {
-      "rank": 80,
-      "lastRank": 86,
-      "entryId": 5475093,
-      "manager": "Deadpool Wolverine",
-      "team": "Deadpool x Wolverine",
-      "gwPoints": 46,
-      "total": 691
-    },
-    {
-      "rank": 81,
-      "lastRank": 84,
-      "entryId": 688643,
-      "manager": "Joni Wong",
-      "team": "Ting Tong United",
-      "gwPoints": 44,
-      "total": 691
-    },
-    {
-      "rank": 82,
-      "lastRank": 81,
-      "entryId": 2023049,
-      "manager": "Total 90",
-      "team": "Total 90",
-      "gwPoints": 42,
-      "total": 690
-    },
-    {
-      "rank": 83,
-      "lastRank": 79,
-      "entryId": 6747017,
-      "manager": "Huai Liang Chew",
-      "team": "Highbury FC",
-      "gwPoints": 41,
-      "total": 690
-    },
-    {
-      "rank": 84,
-      "lastRank": 82,
-      "entryId": 3774923,
-      "manager": "YK Ang",
-      "team": "Gnaky2020 Team",
-      "gwPoints": 40,
-      "total": 688
-    },
-    {
-      "rank": 85,
       "lastRank": 85,
       "entryId": 2170330,
       "manager": "KEAT JEN TNEH",
       "team": "Change Name",
-      "gwPoints": 41,
-      "total": 687
+      "gwPoints": 57,
+      "total": 744
     },
     {
-      "rank": 86,
-      "lastRank": 98,
+      "rank": 75,
+      "lastRank": 69,
+      "entryId": 2329276,
+      "manager": "Tim Lau",
+      "team": "Acube",
+      "gwPoints": 37,
+      "total": 743
+    },
+    {
+      "rank": 76,
+      "lastRank": 71,
+      "entryId": 2829227,
+      "manager": "A K",
+      "team": "ARsaNT",
+      "gwPoints": 38,
+      "total": 743
+    },
+    {
+      "rank": 77,
+      "lastRank": 74,
+      "entryId": 8416231,
+      "manager": "Cheong Chee Poi",
+      "team": "northlondonforever94",
+      "gwPoints": 37,
+      "total": 740
+    },
+    {
+      "rank": 78,
+      "lastRank": 100,
+      "entryId": 4856575,
+      "manager": "Lucasyip Yip",
+      "team": "Lucasyip's Team",
+      "gwPoints": 66,
+      "total": 740
+    },
+    {
+      "rank": 79,
+      "lastRank": 82,
+      "entryId": 2023049,
+      "manager": "Total 90",
+      "team": "Total 90",
+      "gwPoints": 50,
+      "total": 740
+    },
+    {
+      "rank": 80,
+      "lastRank": 78,
+      "entryId": 4795257,
+      "manager": "lee heng keh chung",
+      "team": "harvest day",
+      "gwPoints": 43,
+      "total": 740
+    },
+    {
+      "rank": 81,
+      "lastRank": 80,
+      "entryId": 5475093,
+      "manager": "Deadpool Wolverine",
+      "team": "Deadpool x Wolverine",
+      "gwPoints": 47,
+      "total": 738
+    },
+    {
+      "rank": 82,
+      "lastRank": 86,
       "entryId": 7532958,
       "manager": "Leon Chu",
       "team": "MYGunners8768",
-      "gwPoints": 59,
-      "total": 687
+      "gwPoints": 51,
+      "total": 738
     },
     {
-      "rank": 87,
-      "lastRank": 89,
-      "entryId": 417376,
-      "manager": "Ivan Chua",
-      "team": "K Ivan utd",
-      "gwPoints": 46,
-      "total": 684
-    },
-    {
-      "rank": 88,
-      "lastRank": 97,
-      "entryId": 5278596,
-      "manager": "LEE TZE HENG",
-      "team": "COYG Warriors",
-      "gwPoints": 53,
-      "total": 683
-    },
-    {
-      "rank": 89,
-      "lastRank": 77,
-      "entryId": 714627,
-      "manager": "TatYun Lee",
-      "team": "TatYun's Team",
-      "gwPoints": 31,
-      "total": 682
-    },
-    {
-      "rank": 90,
-      "lastRank": 93,
+      "rank": 83,
+      "lastRank": 90,
       "entryId": 8081978,
       "manager": "killer 5133",
       "team": "killer's Team",
-      "gwPoints": 46,
-      "total": 680
+      "gwPoints": 56,
+      "total": 736
     },
     {
-      "rank": 91,
-      "lastRank": 100,
+      "rank": 84,
+      "lastRank": 73,
+      "entryId": 8263806,
+      "manager": "Teh Kwong Chi",
+      "team": "TKC 4",
+      "gwPoints": 32,
+      "total": 735
+    },
+    {
+      "rank": 85,
+      "lastRank": 83,
+      "entryId": 6747017,
+      "manager": "Huai Liang Chew",
+      "team": "Highbury FC",
+      "gwPoints": 45,
+      "total": 735
+    },
+    {
+      "rank": 86,
+      "lastRank": 76,
+      "entryId": 5588504,
+      "manager": "Kah Sheng C",
+      "team": "Twinkle Gooner",
+      "gwPoints": 36,
+      "total": 733
+    },
+    {
+      "rank": 87,
+      "lastRank": 84,
+      "entryId": 3774923,
+      "manager": "YK Ang",
+      "team": "Gnaky2020 Team",
+      "gwPoints": 43,
+      "total": 731
+    },
+    {
+      "rank": 88,
+      "lastRank": 76,
+      "entryId": 5622016,
+      "manager": "lee jeck",
+      "team": "Lee Jeck",
+      "gwPoints": 32,
+      "total": 729
+    },
+    {
+      "rank": 89,
+      "lastRank": 91,
       "entryId": 4918425,
       "manager": "Paosom Lim",
       "team": "paosom83",
-      "gwPoints": 55,
-      "total": 679
+      "gwPoints": 49,
+      "total": 728
     },
     {
-      "rank": 92,
-      "lastRank": 90,
+      "rank": 90,
+      "lastRank": 92,
       "entryId": 1209702,
       "manager": "Allan Yeoh",
       "team": "Viva Arsenal �",
-      "gwPoints": 42,
-      "total": 679
+      "gwPoints": 48,
+      "total": 727
     },
     {
-      "rank": 93,
-      "lastRank": 106,
+      "rank": 91,
+      "lastRank": 93,
       "entryId": 7270482,
       "manager": "C JH",
       "team": "We Not Alone€^£^€",
-      "gwPoints": 66,
-      "total": 679
+      "gwPoints": 47,
+      "total": 726
+    },
+    {
+      "rank": 92,
+      "lastRank": 87,
+      "entryId": 417376,
+      "manager": "Ivan Chua",
+      "team": "K Ivan utd",
+      "gwPoints": 40,
+      "total": 724
+    },
+    {
+      "rank": 93,
+      "lastRank": 98,
+      "entryId": 6508962,
+      "manager": "Patrick Loo",
+      "team": "ZLATANATOR",
+      "gwPoints": 47,
+      "total": 722
     },
     {
       "rank": 94,
-      "lastRank": 78,
-      "entryId": 3177573,
-      "manager": "tan xiao ren",
-      "team": "R&B",
-      "gwPoints": 29,
-      "total": 678
-    },
-    {
-      "rank": 95,
-      "lastRank": 80,
-      "entryId": 718461,
-      "manager": "Nelson Chan",
-      "team": "LIONEL FC",
-      "gwPoints": 29,
-      "total": 678
-    },
-    {
-      "rank": 96,
       "lastRank": 96,
       "entryId": 6219924,
       "manager": "CS Lee",
       "team": "BoLts FC",
-      "gwPoints": 46,
-      "total": 676
+      "gwPoints": 45,
+      "total": 721
     },
     {
-      "rank": 97,
-      "lastRank": 104,
+      "rank": 95,
+      "lastRank": 89,
+      "entryId": 714627,
+      "manager": "TatYun Lee",
+      "team": "TatYun's Team",
+      "gwPoints": 39,
+      "total": 721
+    },
+    {
+      "rank": 96,
+      "lastRank": 97,
       "entryId": 5274861,
       "manager": "Chuin Liang Yeap",
       "team": "JLteam",
-      "gwPoints": 60,
-      "total": 676
+      "gwPoints": 44,
+      "total": 720
     },
     {
-      "rank": 98,
-      "lastRank": 101,
-      "entryId": 6508962,
-      "manager": "Patrick Loo",
-      "team": "ZLATANATOR",
-      "gwPoints": 51,
-      "total": 675
-    },
-    {
-      "rank": 99,
-      "lastRank": 94,
-      "entryId": 1812968,
-      "manager": "K0@l@ K0@l@",
-      "team": "Fuj1s@n",
-      "gwPoints": 42,
-      "total": 675
-    },
-    {
-      "rank": 100,
-      "lastRank": 91,
-      "entryId": 4856575,
-      "manager": "Lucasyip Yip",
-      "team": "Lucasyip's Team",
-      "gwPoints": 37,
-      "total": 674
-    },
-    {
-      "rank": 101,
-      "lastRank": 99,
-      "entryId": 4159880,
-      "manager": "Khai Ti Jenkinson",
-      "team": "Shadow_WinDD",
-      "gwPoints": 48,
-      "total": 673
-    },
-    {
-      "rank": 102,
-      "lastRank": 88,
+      "rank": 97,
+      "lastRank": 102,
       "entryId": 4962951,
       "manager": "London Red",
       "team": "London's Team",
-      "gwPoints": 31,
-      "total": 672
+      "gwPoints": 47,
+      "total": 719
+    },
+    {
+      "rank": 98,
+      "lastRank": 99,
+      "entryId": 1812968,
+      "manager": "K0@l@ K0@l@",
+      "team": "Fuj1s@n",
+      "gwPoints": 43,
+      "total": 718
+    },
+    {
+      "rank": 99,
+      "lastRank": 88,
+      "entryId": 5278596,
+      "manager": "LEE TZE HENG",
+      "team": "COYG Warriors",
+      "gwPoints": 34,
+      "total": 717
+    },
+    {
+      "rank": 100,
+      "lastRank": 101,
+      "entryId": 4159880,
+      "manager": "Khai Ti Jenkinson",
+      "team": "Shadow_WinDD",
+      "gwPoints": 43,
+      "total": 716
+    },
+    {
+      "rank": 101,
+      "lastRank": 95,
+      "entryId": 718461,
+      "manager": "Nelson Chan",
+      "team": "LIONEL FC",
+      "gwPoints": 28,
+      "total": 706
+    },
+    {
+      "rank": 102,
+      "lastRank": 94,
+      "entryId": 3177573,
+      "manager": "tan xiao ren",
+      "team": "R&B",
+      "gwPoints": 27,
+      "total": 705
     },
     {
       "rank": 103,
-      "lastRank": 95,
+      "lastRank": 103,
       "entryId": 1506368,
       "manager": "David Yong Voon Cheng",
       "team": "Dacrazyman",
-      "gwPoints": 38,
-      "total": 670
+      "gwPoints": 33,
+      "total": 703
     },
     {
       "rank": 104,
-      "lastRank": 109,
-      "entryId": 9896530,
-      "manager": "Aw Kenneth",
-      "team": "Aw's Team",
+      "lastRank": 108,
+      "entryId": 6235904,
+      "manager": "Egg Wong",
+      "team": "Eggy",
       "gwPoints": 50,
-      "total": 658
+      "total": 702
     },
     {
       "rank": 105,
-      "lastRank": 103,
-      "entryId": 8034914,
-      "manager": "沈 志康",
-      "team": "ZhiKang",
-      "gwPoints": 41,
-      "total": 658
+      "lastRank": 109,
+      "entryId": 5461994,
+      "manager": "gunsin sin",
+      "team": "singunsin",
+      "gwPoints": 50,
+      "total": 698
     },
     {
       "rank": 106,
       "lastRank": 110,
-      "entryId": 4014850,
-      "manager": "Mun Arteta",
-      "team": "North London Gunners",
-      "gwPoints": 48,
-      "total": 654
+      "entryId": 1495200,
+      "manager": "Edmond Lim",
+      "team": "EdmondLim FC",
+      "gwPoints": 49,
+      "total": 695
     },
     {
       "rank": 107,
+      "lastRank": 105,
+      "entryId": 8034914,
+      "manager": "沈 志康",
+      "team": "ZhiKang",
+      "gwPoints": 37,
+      "total": 695
+    },
+    {
+      "rank": 108,
+      "lastRank": 114,
+      "entryId": 7892333,
+      "manager": "super KEE",
+      "team": "SuperGunner",
+      "gwPoints": 52,
+      "total": 692
+    },
+    {
+      "rank": 109,
+      "lastRank": 117,
+      "entryId": 5081063,
+      "manager": "Foo Yen Lee",
+      "team": "Devil 7",
+      "gwPoints": 62,
+      "total": 691
+    },
+    {
+      "rank": 110,
       "lastRank": 107,
       "entryId": 2871347,
       "manager": "Chong Qing Kun",
       "team": "KUN27",
-      "gwPoints": 44,
-      "total": 653
-    },
-    {
-      "rank": 108,
-      "lastRank": 105,
-      "entryId": 6235904,
-      "manager": "Egg Wong",
-      "team": "Eggy",
-      "gwPoints": 39,
-      "total": 652
-    },
-    {
-      "rank": 109,
-      "lastRank": 111,
-      "entryId": 5461994,
-      "manager": "gunsin sin",
-      "team": "singunsin",
-      "gwPoints": 44,
-      "total": 648
-    },
-    {
-      "rank": 110,
-      "lastRank": 112,
-      "entryId": 1495200,
-      "manager": "Edmond Lim",
-      "team": "EdmondLim FC",
-      "gwPoints": 44,
-      "total": 646
+      "gwPoints": 33,
+      "total": 686
     },
     {
       "rank": 111,
-      "lastRank": 108,
-      "entryId": 2913719,
-      "manager": "Vincent Him",
-      "team": "Vincent's Team",
-      "gwPoints": 37,
-      "total": 646
-    },
-    {
-      "rank": 112,
-      "lastRank": 102,
-      "entryId": 5076674,
-      "manager": "Wai Kit",
-      "team": "MightyCutieLuLu",
-      "gwPoints": 27,
-      "total": 644
-    },
-    {
-      "rank": 113,
-      "lastRank": 117,
-      "entryId": 6191811,
-      "manager": "KY Teoh Titanmas",
-      "team": "North London Forever",
-      "gwPoints": 52,
-      "total": 643
-    },
-    {
-      "rank": 114,
-      "lastRank": 116,
-      "entryId": 7892333,
-      "manager": "super KEE",
-      "team": "SuperGunner",
-      "gwPoints": 46,
-      "total": 640
-    },
-    {
-      "rank": 115,
-      "lastRank": 114,
-      "entryId": 1929408,
-      "manager": "Elson Wong",
-      "team": "ELSON",
-      "gwPoints": 36,
-      "total": 636
-    },
-    {
-      "rank": 116,
-      "lastRank": 115,
-      "entryId": 1675789,
-      "manager": "Zhe Xian Hoe",
-      "team": "aGGro",
-      "gwPoints": 33,
-      "total": 630
-    },
-    {
-      "rank": 117,
-      "lastRank": 113,
-      "entryId": 5081063,
-      "manager": "Foo Yen Lee",
-      "team": "Devil 7",
-      "gwPoints": 28,
-      "total": 629
-    },
-    {
-      "rank": 118,
-      "lastRank": 119,
+      "lastRank": 118,
       "entryId": 5179370,
       "manager": "Jacky Chee",
       "team": "ArsenalFC",
-      "gwPoints": 44,
-      "total": 625
+      "gwPoints": 60,
+      "total": 685
     },
     {
-      "rank": 119,
-      "lastRank": 118,
+      "rank": 112,
+      "lastRank": 104,
+      "entryId": 9896530,
+      "manager": "Aw Kenneth",
+      "team": "Aw's Team",
+      "gwPoints": 27,
+      "total": 685
+    },
+    {
+      "rank": 113,
+      "lastRank": 111,
+      "entryId": 2913719,
+      "manager": "Vincent Him",
+      "team": "Vincent's Team",
+      "gwPoints": 38,
+      "total": 684
+    },
+    {
+      "rank": 114,
+      "lastRank": 106,
+      "entryId": 4014850,
+      "manager": "Mun Arteta",
+      "team": "North London Gunners",
+      "gwPoints": 30,
+      "total": 684
+    },
+    {
+      "rank": 115,
+      "lastRank": 116,
+      "entryId": 1675789,
+      "manager": "Zhe Xian Hoe",
+      "team": "aGGro",
+      "gwPoints": 53,
+      "total": 683
+    },
+    {
+      "rank": 116,
+      "lastRank": 113,
+      "entryId": 6191811,
+      "manager": "KY Teoh Titanmas",
+      "team": "North London Forever",
+      "gwPoints": 33,
+      "total": 676
+    },
+    {
+      "rank": 117,
+      "lastRank": 119,
       "entryId": 3116698,
       "manager": "KKH K.",
       "team": "Pancake",
-      "gwPoints": 32,
-      "total": 620
+      "gwPoints": 54,
+      "total": 674
     },
     {
-      "rank": 120,
-      "lastRank": 123,
+      "rank": 118,
+      "lastRank": 112,
+      "entryId": 5076674,
+      "manager": "Wai Kit",
+      "team": "MightyCutieLuLu",
+      "gwPoints": 25,
+      "total": 669
+    },
+    {
+      "rank": 119,
+      "lastRank": 120,
       "entryId": 5277309,
       "manager": "Alexis Wei yang",
       "team": "Alexisyang888",
-      "gwPoints": 42,
-      "total": 604
+      "gwPoints": 59,
+      "total": 663
+    },
+    {
+      "rank": 120,
+      "lastRank": 115,
+      "entryId": 1929408,
+      "manager": "Elson Wong",
+      "team": "ELSON",
+      "gwPoints": 22,
+      "total": 658
     },
     {
       "rank": 121,
-      "lastRank": 121,
-      "entryId": 4985133,
-      "manager": "Wing Hoe Yee",
-      "team": "icesenal",
-      "gwPoints": 30,
-      "total": 595
+      "lastRank": 122,
+      "entryId": 4797662,
+      "manager": "Chiow Yuan Khai",
+      "team": "Gunnerzzzzz",
+      "gwPoints": 58,
+      "total": 652
     },
     {
       "rank": 122,
       "lastRank": 124,
-      "entryId": 4797662,
-      "manager": "Chiow Yuan Khai",
-      "team": "Gunnerzzzzz",
-      "gwPoints": 45,
-      "total": 594
-    },
-    {
-      "rank": 123,
-      "lastRank": 120,
-      "entryId": 5135159,
-      "manager": "Chia Ting Yap",
-      "team": "Titi FC",
-      "gwPoints": 24,
-      "total": 591
-    },
-    {
-      "rank": 124,
-      "lastRank": 122,
       "entryId": 5705589,
       "manager": "Ivan Foong",
       "team": "awei26",
-      "gwPoints": 27,
-      "total": 591
+      "gwPoints": 59,
+      "total": 650
     },
     {
-      "rank": 125,
-      "lastRank": 126,
-      "entryId": 2180141,
-      "manager": "Gunner Life",
-      "team": "immoartalGunners",
-      "gwPoints": 42,
-      "total": 586
+      "rank": 123,
+      "lastRank": 121,
+      "entryId": 4985133,
+      "manager": "Wing Hoe Yee",
+      "team": "icesenal",
+      "gwPoints": 51,
+      "total": 646
     },
     {
-      "rank": 126,
-      "lastRank": 129,
-      "entryId": 1865625,
-      "manager": "Rice 41",
-      "team": "Rice 41",
-      "gwPoints": 38,
-      "total": 572
-    },
-    {
-      "rank": 127,
-      "lastRank": 125,
-      "entryId": 5957899,
-      "manager": "ChengKiong Lim",
-      "team": "ChengKiong's Team",
-      "gwPoints": 25,
-      "total": 570
-    },
-    {
-      "rank": 128,
+      "rank": 124,
       "lastRank": 128,
       "entryId": 5076217,
       "manager": "Winson pow",
       "team": "RICEFUNFAN",
-      "gwPoints": 35,
-      "total": 569
+      "gwPoints": 75,
+      "total": 644
     },
     {
-      "rank": 129,
-      "lastRank": 127,
+      "rank": 125,
+      "lastRank": 125,
+      "entryId": 2180141,
+      "manager": "Gunner Life",
+      "team": "immoartalGunners",
+      "gwPoints": 52,
+      "total": 638
+    },
+    {
+      "rank": 126,
+      "lastRank": 123,
+      "entryId": 5135159,
+      "manager": "Chia Ting Yap",
+      "team": "Titi FC",
+      "gwPoints": 41,
+      "total": 632
+    },
+    {
+      "rank": 127,
+      "lastRank": 129,
       "entryId": 4571082,
       "manager": "Joash Lim",
       "team": "Gooners Juniors",
-      "gwPoints": 25,
-      "total": 563
+      "gwPoints": 53,
+      "total": 616
+    },
+    {
+      "rank": 128,
+      "lastRank": 127,
+      "entryId": 5957899,
+      "manager": "ChengKiong Lim",
+      "team": "ChengKiong's Team",
+      "gwPoints": 41,
+      "total": 611
+    },
+    {
+      "rank": 129,
+      "lastRank": 126,
+      "entryId": 1865625,
+      "manager": "Rice 41",
+      "team": "Rice 41",
+      "gwPoints": 34,
+      "total": 606
     },
     {
       "rank": 130,
@@ -1181,26 +1181,26 @@
       "entryId": 9324402,
       "manager": "Alexandre Yong",
       "team": "LaDyBirdFC",
-      "gwPoints": 31,
-      "total": 551
+      "gwPoints": 41,
+      "total": 592
     },
     {
       "rank": 131,
-      "lastRank": 132,
+      "lastRank": 131,
       "entryId": 10528215,
       "manager": "San Cheong",
       "team": "San",
-      "gwPoints": 57,
-      "total": 495
+      "gwPoints": 54,
+      "total": 549
     },
     {
       "rank": 132,
-      "lastRank": 131,
+      "lastRank": 132,
       "entryId": 9454750,
       "manager": "Tan Tze Ler",
       "team": "LifetoDefend",
-      "gwPoints": 20,
-      "total": 461
+      "gwPoints": 59,
+      "total": 520
     },
     {
       "rank": 133,
@@ -1208,8 +1208,8 @@
       "entryId": 10706114,
       "manager": "Zac Xiansze Loh",
       "team": "GIGI",
-      "gwPoints": 50,
-      "total": 429
+      "gwPoints": 49,
+      "total": 478
     }
   ],
   "highestGw": {
@@ -1239,27 +1239,27 @@
         "score": 116
       },
       {
-        "manager": "Darryl Koh",
-        "score": 115
-      },
-      {
         "manager": "Low Chee Kuang",
         "score": 115
       },
       {
-        "manager": "Yuen Khai Khoo",
-        "score": 114
+        "manager": "Darryl Koh",
+        "score": 115
       },
       {
         "manager": "Kar Yee Ang",
         "score": 114
       },
       {
-        "manager": "louis thong",
-        "score": 112
+        "manager": "Yuen Khai Khoo",
+        "score": 114
       },
       {
         "manager": "CheePue Chan",
+        "score": 112
+      },
+      {
+        "manager": "louis thong",
         "score": 112
       },
       {
@@ -1267,19 +1267,19 @@
         "score": 111
       },
       {
-        "manager": "黑翼 白毛",
-        "score": 109
-      },
-      {
         "manager": "무패의 아르테타",
         "score": 109
       },
       {
-        "manager": "Yong Kong Soon",
-        "score": 106
+        "manager": "黑翼 白毛",
+        "score": 109
       },
       {
         "manager": "Ng yucong",
+        "score": 106
+      },
+      {
+        "manager": "Yong Kong Soon",
         "score": 106
       },
       {
@@ -1367,11 +1367,11 @@
         "score": 92
       },
       {
-        "manager": "Number 14 Sit",
+        "manager": "Huai Liang Chew",
         "score": 91
       },
       {
-        "manager": "Huai Liang Chew",
+        "manager": "Number 14 Sit",
         "score": 91
       },
       {
@@ -1387,11 +1387,11 @@
         "score": 90
       },
       {
-        "manager": "Jasper Ong",
+        "manager": "Teong Ah",
         "score": 89
       },
       {
-        "manager": "Teong Ah",
+        "manager": "Jasper Ong",
         "score": 89
       },
       {
@@ -1459,11 +1459,11 @@
         "score": 82
       },
       {
-        "manager": "Kean Wu Tan",
+        "manager": "Chen Wei Khang",
         "score": 82
       },
       {
-        "manager": "Chen Wei Khang",
+        "manager": "Kean Wu Tan",
         "score": 82
       },
       {
@@ -1471,11 +1471,11 @@
         "score": 82
       },
       {
-        "manager": "沈 志康",
+        "manager": "Wai Onn Phoo",
         "score": 82
       },
       {
-        "manager": "Wai Onn Phoo",
+        "manager": "沈 志康",
         "score": 82
       },
       {
@@ -1483,11 +1483,11 @@
         "score": 82
       },
       {
-        "manager": "Francis Chong",
+        "manager": "William Goh",
         "score": 81
       },
       {
-        "manager": "William Goh",
+        "manager": "Francis Chong",
         "score": 81
       },
       {
@@ -1535,11 +1535,11 @@
         "score": 79
       },
       {
-        "manager": "Chia Ting Yap",
+        "manager": "lee heng keh chung",
         "score": 78
       },
       {
-        "manager": "lee heng keh chung",
+        "manager": "Chia Ting Yap",
         "score": 78
       },
       {
@@ -1563,11 +1563,11 @@
         "score": 77
       },
       {
-        "manager": "Tim Lau",
+        "manager": "gunsin sin",
         "score": 77
       },
       {
-        "manager": "gunsin sin",
+        "manager": "Tim Lau",
         "score": 77
       },
       {
@@ -1579,11 +1579,11 @@
         "score": 77
       },
       {
-        "manager": "WAI HONG Yap",
+        "manager": "Chuin Liang Yeap",
         "score": 76
       },
       {
-        "manager": "Chuin Liang Yeap",
+        "manager": "WAI HONG Yap",
         "score": 76
       },
       {
@@ -1603,11 +1603,15 @@
         "score": 75
       },
       {
+        "manager": "Wai Kit",
+        "score": 75
+      },
+      {
         "manager": "Kim Tay",
         "score": 75
       },
       {
-        "manager": "Wai Kit",
+        "manager": "Man Yuan",
         "score": 75
       },
       {
@@ -1615,7 +1619,7 @@
         "score": 75
       },
       {
-        "manager": "Man Yuan",
+        "manager": "Winson pow",
         "score": 75
       },
       {
@@ -1683,11 +1687,15 @@
         "score": 69
       },
       {
+        "manager": "Vincent Him",
+        "score": 68
+      },
+      {
         "manager": "KKH K.",
         "score": 68
       },
       {
-        "manager": "Vincent Him",
+        "manager": "Leon Chu",
         "score": 68
       },
       {
@@ -1696,10 +1704,6 @@
       },
       {
         "manager": "San Cheong",
-        "score": 68
-      },
-      {
-        "manager": "Leon Chu",
         "score": 68
       },
       {
@@ -1741,10 +1745,6 @@
       {
         "manager": "Gunner Life",
         "score": 62
-      },
-      {
-        "manager": "Winson pow",
-        "score": 60
       }
     ]
   },
@@ -1797,22 +1797,26 @@
       {
         "manager": "Chee Hoong Jun",
         "wins": 1
+      },
+      {
+        "manager": "Henry XIV",
+        "wins": 1
       }
     ]
   },
   "weeklyTop": {
-    "manager": "Chee Hoong Jun",
-    "team": "0 years more",
-    "score": 76,
-    "gw": 13
+    "manager": "Henry XIV",
+    "team": "Henry xiv",
+    "score": 88,
+    "gw": 14
   },
   "report": {
     "flags": {
       "recordBroken": false,
       "leaderChanged": false,
       "prevLeader": "Yuen Khai Khoo",
-      "gapToSecond": 23,
-      "weeklyTopScore": 76
+      "gapToSecond": 20,
+      "weeklyTopScore": 88
     }
   }
 }
